@@ -57,7 +57,7 @@
     "@vitest/utils": "^4.0.1",
     "better-sqlite3": "^11.6.0",
     "fastify": "^5.6.1",
-    "file-type": "^19.6.0",
+    "file-type": "^21.3.1",
     "jiti": "^2.6.1",
     "table": "^6.9.0",
     "tinyrainbow": "^3.0.3"
